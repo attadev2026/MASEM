@@ -1,0 +1,17 @@
+user collector
+topic read masem/v1/sites/+/devices/+/telemetry
+
+user GW-NORTH-019
+topic write masem/v1/sites/north-campus/devices/GW-NORTH-019/telemetry
+
+user NODE-7F2A
+topic write masem/v1/sites/north-campus/devices/NODE-7F2A/telemetry
+
+user GW-DELTA-004
+topic write masem/v1/sites/north-campus/devices/GW-DELTA-004/telemetry
+
+user GW-SIGMA-008
+topic write masem/v1/sites/north-campus/devices/GW-SIGMA-008/telemetry
+
+user NODE-3C11
+topic write masem/v1/sites/north-campus/devices/NODE-3C11/telemetry

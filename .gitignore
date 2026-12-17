@@ -1,0 +1,10 @@
+node_modules/
+**/node_modules/
+**/dist/
+.env
+**/.env
+*.log
+npm-debug.log*
+masem-backend/mqtt/passwordfile
+iot/iot/esp32_mqtt/include/secrets.h
+iot/iot/esp32_mqtt/.pio/

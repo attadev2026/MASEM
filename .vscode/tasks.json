@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "MASEM API (local PostgreSQL)",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"set DATABASE_URL=postgresql://postgres@127.0.0.1:5432/masem_local_dd6b7808&&set NODE_ENV=development&&set PORT=8081&&npm run start --workspace masem-backend"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "MASEM Frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": true
+		}
+	]
+}

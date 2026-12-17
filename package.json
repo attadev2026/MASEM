@@ -1,0 +1,16 @@
+{
+  "name": "masem-project",
+  "private": true,
+  "workspaces": [
+    "masem-frontend",
+    "masem-backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace masem-frontend",
+    "dev:api": "npm run dev --workspace masem-backend",
+    "build": "npm run build --workspace masem-frontend",
+    "test": "npm run test --workspace masem-frontend && npm run test --workspace masem-backend && npm run test:agents",
+    "test:agents": "python -m unittest discover -s masem-agents/tests -t masem-agents",
+    "start": "npm run start --workspace masem-backend"
+  }
+}
